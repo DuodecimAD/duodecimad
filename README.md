@@ -15,4 +15,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-![DuodecimAD's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DuodecimAD&theme=tokyonight&show_icons=true&hide_border=true&layout=compact)
+![DuodecimAD's Top Languages](https://github-readme-stats-chi-navy-57.vercel.app/api/top-langs/?username=DuodecimAD&theme=tokyonight&show_icons=true&hide_border=true&layout=compact)
